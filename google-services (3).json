@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "751970359533",
+    "project_id": "byzone-34234",
+    "storage_bucket": "byzone-34234.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:751970359533:android:0e8c34592b45e69d9394e4",
+        "android_client_info": {
+          "package_name": "byzone.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGZ8gp8xOom9TIPuht2sxbA8EDl1GYtak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      },
+      "admob_app_id": "ca-app-pub-5874504752863793~1417221154"
+    }
+  ],
+  "configuration_version": "1"
+}
